@@ -1,0 +1,30 @@
+name: froots
+description: Froots grocery storefront based on the Pixso desktop UI kit.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/pixso/
+    - assets/fonts/OFL-JosefinSans.txt
+    - assets/fonts/OFL-Roboto.txt
+  fonts:
+    - family: Josefin Sans
+      fonts:
+        - asset: assets/fonts/JosefinSans.ttf
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto.ttf
